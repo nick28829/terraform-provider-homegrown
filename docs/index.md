@@ -4,7 +4,7 @@ page_title: "Homegrown provider"
 
 # Homegrown provider
 
-Manages apps and their surroundings in a [Homegrown](https://homegrown.tech) garden, a private cloud on your own servers.
+Manages apps and their surroundings in a [Homegrown](https://homegrown-cloud.tech) garden, a private cloud on your own servers.
 
 ## Example
 

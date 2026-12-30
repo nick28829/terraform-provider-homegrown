@@ -1,6 +1,6 @@
 # OpenTofu provider for Homegrown
 
-Describes the apps, tasks, secrets, projects and gateways of a [Homegrown](https://homegrown.tech) garden as code. It works with OpenTofu and Terraform from version 1.11, because passwords never become a part of the state.
+Describes the apps, tasks, secrets, projects and gateways of a [Homegrown](https://homegrown-cloud.tech) garden as code. It works with OpenTofu and Terraform from version 1.11, because passwords never become a part of the state.
 
 It is not in the registry yet. Until then, build it with `make build` and add this to `~/.tofurc`:
 

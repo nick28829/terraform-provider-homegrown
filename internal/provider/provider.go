@@ -29,7 +29,7 @@ func (p homegrown) Metadata(_ context.Context, _ provider.MetadataRequest, r *pr
 
 func (homegrown) Schema(_ context.Context, _ provider.SchemaRequest, r *provider.SchemaResponse) {
 	r.Schema = schema.Schema{
-		MarkdownDescription: "Manages apps and their surroundings in a [Homegrown](https://homegrown.tech) garden, a private cloud on your own servers.",
+		MarkdownDescription: "Manages apps and their surroundings in a [Homegrown](https://homegrown-cloud.tech) garden, a private cloud on your own servers.",
 		Attributes: map[string]schema.Attribute{
 			"token": schema.StringAttribute{
 				Optional: true, Sensitive: true,

@@ -1,0 +1,6 @@
+/dist/
+/terraform-provider-homegrown
+.DS_Store
+.env
+.terraform/
+*.tfstate*

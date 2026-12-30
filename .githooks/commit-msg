@@ -1,0 +1,2 @@
+#!/bin/sh
+exec scripts/check-commits.sh --file "$1"
